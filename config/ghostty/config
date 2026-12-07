@@ -6,14 +6,17 @@ font-family = 0xProto Nerd Font
 font-family = PragmataPro Mono Liga
 font-size = 13
 
-# Catppuccin (themes/), following the system light/dark appearance
-theme = light:catppuccin-latte.conf,dark:catppuccin-mocha.conf
+# Luna / Dark Luna (themes/, from luna-themes), following the system light/dark appearance
+theme = light:luna.conf,dark:dark-luna.conf
 
 window-padding-x = 8
 window-padding-y = 6
 window-padding-balance = true
 scrollback-limit = 1073741824
 
+# Selecting text copies it to the system clipboard (and the selection
+# clipboard on Linux)
+copy-on-select = both
 clipboard-paste-protection = false
 clipboard-paste-bracketed-safe = true
 keybind = performable:super+shift+c=copy_to_clipboard:plain
